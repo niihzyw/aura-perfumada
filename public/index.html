@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Perfumada | Perfumes árabes e decants</title>
+  <meta name="description" content="Perfumes árabes da Lattafa, Armaf, Al Wataniah, French Avenue e Maison Alhambra, em frasco ou decant de 15 ml. Pedidos pelo WhatsApp.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Faixa de aviso -->
+  <div class="aviso-topo">
+    <p>Pedidos e encomendas pelo WhatsApp <a href="#" data-whats="geral" target="_blank" rel="noopener" class="whats-num">(13) 97605-2211</a>. Entrega ou retirada combinada.</p>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="topo" id="topo">
+    <div class="topo-inner">
+      <form class="busca-topo" id="formBusca" role="search">
+        <label for="buscaTopo" class="sr">Buscar perfume</label>
+        <input type="search" id="buscaTopo" placeholder="Buscar perfume, marca ou nota">
+        <button type="submit" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+
+      <a href="#inicio" class="marca" data-inicio="1">
+        <img src="logo.png" alt="" width="52" height="52">
+        <span class="marca-texto">
+          <span class="marca-nome">Aura Perfumada</span>
+          <span class="marca-sub">perfumaria árabe</span>
+        </span>
+      </a>
+
+      <div class="topo-acoes">
+        <a href="#" class="icone-btn" data-whats="geral" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+        </a>
+        <button class="icone-btn sacola-btn" id="abrirSacola" aria-label="Abrir seu pedido">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="contador" id="contador">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu de categorias -->
+    <nav class="categorias" aria-label="Categorias">
+      <div class="categorias-inner">
+        <a href="#inicio" data-inicio="1">Início</a>
+        <a href="#catalogo" data-filtro-genero="Feminino">Árabes femininos</a>
+        <a href="#catalogo" data-filtro-genero="Masculino">Árabes masculinos</a>
+        <a href="#catalogo" data-filtro-genero="Unissex">Unissex</a>
+        <a href="#catalogo" data-filtro-tamanho="15 ml">Decants 15 ml</a>
+        <a href="#catalogo" data-filtro-marca="Lattafa">Lattafa</a>
+        <a href="#catalogo" data-filtro-marca="Armaf">Armaf</a>
+        <a href="#catalogo" data-filtro-marca="Maison Alhambra">Maison Alhambra</a>
+        <a href="#como-pedir">Como pedir</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Banner rotativo -->
+    <section class="banner home" id="inicio" aria-roledescription="carrossel" aria-label="Destaques">
+      <div class="banner-trilho" id="bannerTrilho">
+        <div class="slide slide-marca">
+          <div class="slide-inner">
+            <img src="logo.png" alt="Aura Perfumada. Sua essência, seu brilho. By Clarissa" class="slide-arte" width="600" height="600">
+            <div class="slide-texto">
+              <h1>Perfumes árabes, contratipos e decants</h1>
+              <p>Lattafa, Armaf, Al Wataniah, French Avenue e Maison Alhambra. Escolha aqui e feche o pedido com a Clarissa pelo WhatsApp.</p>
+              <a href="#catalogo" class="btn btn-claro" data-lista-tudo="1">Ver o catálogo</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide slide-decants">
+          <div class="slide-inner">
+            <div class="slide-fotos">
+              <img src="img/decants/royal-amber.jpg" alt="">
+              <img src="img/decants/yara-tous.jpg" alt="">
+              <img src="img/decants/asad.jpg" alt="">
+            </div>
+            <div class="slide-texto">
+              <h2>Decants de 15 ml a partir de R$ 59,90</h2>
+              <p>Os árabes mais vendidos em frasco de bolso. Para conhecer antes do frasco inteiro, levar na bolsa ou dar de presente.</p>
+              <a href="#catalogo" class="btn btn-claro" data-filtro-tamanho="15 ml">Ver decants</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide slide-encomenda">
+          <div class="slide-inner">
+            <div class="slide-fotos">
+              <img src="img/lattafa-tharwah-gold.jpg" alt="">
+              <img src="img/lattafa-haya-emaan.jpg" alt="">
+              <img src="img/maison-alhambra-salvo-elixir.jpg" alt="">
+            </div>
+            <div class="slide-texto">
+              <h2>Não achou o seu perfume?</h2>
+              <p>Mande o nome ou um print pelo WhatsApp. Trabalhamos com encomenda e procuramos para você.</p>
+              <a href="#" class="btn btn-claro" data-whats="consulta" target="_blank" rel="noopener">Pedir uma encomenda</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="banner-seta anterior" id="bannerAnterior" aria-label="Destaque anterior">‹</button>
+      <button class="banner-seta proxima" id="bannerProximo" aria-label="Próximo destaque">›</button>
+      <div class="banner-pontos" id="bannerPontos"></div>
+    </section>
+
+    <!-- Vantagens -->
+    <section class="vantagens home" aria-label="Como funciona">
+      <div class="vantagens-inner">
+        <div class="vantagem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>
+          <div><strong>Atendimento pelo WhatsApp</strong><span>Tire dúvidas e feche o pedido</span></div>
+        </div>
+        <div class="vantagem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.5"/><circle cx="17" cy="17.5" r="1.5"/></svg>
+          <div><strong>Entrega ou retirada</strong><span>Taxa e horário combinados</span></div>
+        </div>
+        <div class="vantagem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg>
+          <div><strong>Encomendas</strong><span>Procuramos o perfume que você quer</span></div>
+        </div>
+        <div class="vantagem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 3h4v3h-4zM9 6h6l1 3v10a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V9z"/><path d="M8 13h8"/></svg>
+          <div><strong>Decants de 15 ml</strong><span>Para conhecer antes do frasco</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Femininos e masculinos -->
+    <section class="bloco home">
+      <h2 class="bloco-titulo">Fragrâncias femininas e masculinas</h2>
+      <div class="generos">
+        <a href="#catalogo" class="genero-card" data-filtro-genero="Feminino">
+          <div class="genero-fotos">
+            <img src="img/lattafa-yara-candy.jpg" alt="" loading="lazy">
+            <img src="img/lattafa-haya-tradicional.jpg" alt="" loading="lazy">
+            <img src="img/al-wataniah-sabah-al-ward-garden.jpg" alt="" loading="lazy">
+          </div>
+          <div class="genero-texto"><strong>Femininos</strong><span>Ver todos</span></div>
+        </a>
+        <a href="#catalogo" class="genero-card" data-filtro-genero="Masculino">
+          <div class="genero-fotos">
+            <img src="img/lattafa-asad-tradicional.jpg" alt="" loading="lazy">
+            <img src="img/maison-alhambra-salvo-elixir.jpg" alt="" loading="lazy">
+            <img src="img/lattafa-fakhar-black.jpg" alt="" loading="lazy">
+          </div>
+          <div class="genero-texto"><strong>Masculinos</strong><span>Ver todos</span></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Marcas -->
+    <section class="bloco home">
+      <h2 class="bloco-titulo">Compre por marca</h2>
+      <div class="marcas" id="marcas"></div>
+    </section>
+
+    <!-- Fileira: mais procurados -->
+    <section class="bloco home">
+      <div class="fileira-cabeca">
+        <h2 class="bloco-titulo">Mais procurados</h2>
+        <a href="#catalogo" class="ver-todos" data-lista-tudo="1">Ver todos os perfumes</a>
+        <div class="setas" data-alvo="fileiraDestaques">
+          <button data-dir="-1" aria-label="Anterior">‹</button>
+          <button data-dir="1" aria-label="Próximo">›</button>
+        </div>
+      </div>
+      <div class="fileira" id="fileiraDestaques"></div>
+    </section>
+
+    <!-- Decants -->
+    <section class="bloco bloco-decants home" id="decants">
+      <div class="fileira-cabeca">
+        <h2 class="bloco-titulo">Decants femininos de 15 ml</h2>
+        <a href="#catalogo" class="ver-todos" data-filtro-tamanho="15 ml" data-filtro-genero="Feminino">Ver todos</a>
+        <div class="setas" data-alvo="fileiraDecantsF">
+          <button data-dir="-1" aria-label="Anterior">‹</button>
+          <button data-dir="1" aria-label="Próximo">›</button>
+        </div>
+      </div>
+      <div class="fileira" id="fileiraDecantsF"></div>
+
+      <div class="fileira-cabeca">
+        <h2 class="bloco-titulo">Decants masculinos de 15 ml</h2>
+        <a href="#catalogo" class="ver-todos" data-filtro-tamanho="15 ml" data-filtro-genero="Masculino">Ver todos</a>
+        <div class="setas" data-alvo="fileiraDecantsM">
+          <button data-dir="-1" aria-label="Anterior">‹</button>
+          <button data-dir="1" aria-label="Próximo">›</button>
+        </div>
+      </div>
+      <div class="fileira" id="fileiraDecantsM"></div>
+    </section>
+
+    <!-- Catálogo completo -->
+    <section class="bloco" id="catalogo">
+      <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-inicio="1">Início</a> <span aria-hidden="true">/</span> <span id="trilhaAtual">Todos os perfumes</span></nav>
+      <h1 class="lista-titulo" id="listaTitulo">Todos os perfumes</h1>
+      <div class="catalogo">
+        <aside class="filtros" id="painelFiltros" aria-label="Filtros">
+          <div class="filtros-topo">
+            <h3>Filtrar</h3>
+            <button class="fechar" id="fecharFiltros" aria-label="Fechar filtros">×</button>
+          </div>
+
+          <div class="filtro-secao">
+            <h3>Ordenar por</h3>
+            <select id="filtroOrdem" aria-label="Ordenar por">
+              <option value="padrao">Destaques</option>
+              <option value="menor">Menor preço</option>
+              <option value="maior">Maior preço</option>
+              <option value="nome">Nome (A a Z)</option>
+            </select>
+          </div>
+
+          <div class="filtro-secao">
+            <h3>Gênero</h3>
+            <div class="checks" data-grupo="generos"></div>
+          </div>
+
+          <div class="filtro-secao">
+            <h3>Tamanho</h3>
+            <div class="checks" data-grupo="tamanhos"></div>
+          </div>
+
+          <div class="filtro-secao">
+            <h3>Marca</h3>
+            <div class="checks" data-grupo="marcas"></div>
+          </div>
+
+          <div class="filtro-secao">
+            <h3>Preço</h3>
+            <div class="checks" data-grupo="precos"></div>
+          </div>
+
+          <div class="filtros-acoes">
+            <button class="btn-limpar-filtros" id="limparFiltrosPainel">Limpar filtros</button>
+            <button class="btn btn-claro largo" id="verResultados">Ver resultados</button>
+          </div>
+        </aside>
+
+        <div class="catalogo-lista">
+          <div class="catalogo-barra">
+            <p class="resultado" id="resultado" aria-live="polite"></p>
+            <button class="btn-filtrar" id="abrirFiltros">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+              Filtrar
+            </button>
+          </div>
+          <div class="filtros-ativos" id="filtrosAtivos"></div>
+          <div class="grade" id="grade"></div>
+          <div class="paginacao">
+            <p id="contagemPagina"></p>
+            <button class="btn btn-contorno" id="verMais" hidden>Ver mais produtos</button>
+          </div>
+          <p class="vazio" id="vazio" hidden>Nenhum perfume encontrado com esses filtros. Se procura um que não está aqui, <a href="#" data-whats="consulta" target="_blank" rel="noopener">pergunte pelo WhatsApp</a>: trabalhamos com encomenda.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como pedir -->
+    <section class="bloco" id="como-pedir">
+      <h2 class="bloco-titulo">Como pedir</h2>
+      <ol class="passos">
+        <li>
+          <h3>Escolha</h3>
+          <p>Adicione os perfumes ao seu pedido aqui no site, ou mande o nome ou a foto do perfume pelo WhatsApp.</p>
+        </li>
+        <li>
+          <h3>Confirme a disponibilidade</h3>
+          <p>A maior parte trabalha sob encomenda. Antes de fechar, a gente confirma se tem pronta entrega ou o prazo da encomenda.</p>
+        </li>
+        <li>
+          <h3>Receba ou retire</h3>
+          <p>Entregamos com taxa a combinar, ou você retira em horário marcado.</p>
+        </li>
+      </ol>
+      <p class="aviso">Valores, prazos e taxas de entrega são confirmados no atendimento.</p>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape" id="contato">
+    <div class="rodape-inner">
+      <div class="rodape-col rodape-sobre">
+        <img src="logo.png" alt="Aura Perfumada, by Clarissa" width="96" height="96">
+        <p>Perfumes árabes, contratipos e decants. Atendimento da Clarissa pelo WhatsApp.</p>
+      </div>
+      <div class="rodape-col">
+        <h3>Categorias</h3>
+        <a href="#catalogo" data-filtro-genero="Feminino">Árabes femininos</a>
+        <a href="#catalogo" data-filtro-genero="Masculino">Árabes masculinos</a>
+        <a href="#catalogo" data-filtro-genero="Unissex">Unissex</a>
+        <a href="#catalogo" data-filtro-tamanho="15 ml">Decants 15 ml</a>
+      </div>
+      <div class="rodape-col">
+        <h3>Marcas</h3>
+        <a href="#catalogo" data-filtro-marca="Lattafa">Lattafa</a>
+        <a href="#catalogo" data-filtro-marca="Armaf">Armaf</a>
+        <a href="#catalogo" data-filtro-marca="French Avenue">French Avenue</a>
+        <a href="#catalogo" data-filtro-marca="Al Wataniah">Al Wataniah</a>
+        <a href="#catalogo" data-filtro-marca="Maison Alhambra">Maison Alhambra</a>
+      </div>
+      <div class="rodape-col">
+        <h3>Atendimento</h3>
+        <a href="#" data-whats="geral" target="_blank" rel="noopener">WhatsApp <span class="whats-num sem-quebra">(13) 97605-2211</span></a>
+        <a href="#como-pedir">Como pedir</a>
+        <a class="link-insta" id="linkInsta" target="_blank" rel="noopener" hidden></a>
+      </div>
+    </div>
+    <div class="rodape-fim">
+      <p>© <span id="ano"></span> Aura Perfumada, by Clarissa</p>
+      <p class="credito">Site desenvolvido por <a href="https://instagram.com/niihzyw" target="_blank" rel="noopener">@niihzyw</a></p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a href="#" class="whats-flutuante" data-whats="geral" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+  </a>
+
+  <!-- Pedido -->
+  <div class="sacola-fundo" id="sacolaFundo"></div>
+  <aside class="sacola" id="sacola" aria-label="Seu pedido" aria-hidden="true">
+    <div class="sacola-topo">
+      <h2>Seu pedido</h2>
+      <button class="fechar" id="fecharSacola" aria-label="Fechar">×</button>
+    </div>
+    <ul class="sacola-itens" id="sacolaItens"></ul>
+    <div class="sacola-rodape">
+      <p class="sacola-total"><span>Total estimado</span> <strong id="sacolaTotal">R$ 0,00</strong></p>
+      <p class="sacola-obs">Valores e disponibilidade são confirmados pelo WhatsApp.</p>
+      <button class="btn btn-claro largo" id="enviarPedido">Enviar pedido pelo WhatsApp</button>
+      <button class="btn-limpar" id="limparSacola">Esvaziar pedido</button>
+    </div>
+  </aside>
+
+  <div class="aviso-rapido" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="catalogo.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
